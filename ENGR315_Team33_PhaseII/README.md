@@ -2,7 +2,7 @@
 
 **ENGR 315 Computational Methods in Engineering — Team 33**  
 **Contributors:** Dylan Wagner and Mitchell Kim  
-**Phase II: Sub-Task 6 — Python Analysis and Progress Report**
+**Final Project Report — Sub-Tasks 1–10**
 
 ## Objective and Motivation
 
@@ -143,14 +143,67 @@ Interpretation: Differences between groups do not prove the effect of adding fly
 
 <!-- END GENERATED RESULTS -->
 
-## Actions That Need to Be Completed
+## Final Discussion and Conclusions (Sub-Task 7)
 
-- [x] Define three question/method pairs and prepare Python code for all three.
-- [x] Include a checked, limited test for Question 1 and its actual console output and plot.
-- [x] Run the full 1,030-sample analysis, generate all final results and plots, and update the README.
-- [x] Review the plots and conclusions for each question; note mixture composition as a possible confounder.
-- [ ] Commit/push the final scripts, README, dataset, console outputs, and plots to Team 33's GitHub repository.
-- [ ] Submit **Team 33's own project GitHub repository URL** in Canvas.
+### Question 1: How does curing age relate to concrete compressive strength?
+
+A clear overall positive trend was observed between curing age and compressive strength. The Pearson correlation coefficient was 0.3289, and the logarithmic model was `strength = 11.3110 + 7.7423 ln(age)`, with an R² of 0.3049. This supports our expectation that concrete generally gains strength as it cures and is consistent with a decreasing rate of strength gain over time. However, the model explains only about 30.5% of the variation in strength. Differences in mix composition and unequal sample counts across curing ages help explain why the average strength does not increase at every recorded age. Further analysis controlling for mix composition could improve the prediction.
+
+### Question 2: How does the water-to-cement ratio relate to concrete compressive strength?
+
+A clear negative trend was observed. The Pearson correlation coefficient was -0.5007, and the linear regression model was `strength = 55.7502 - 26.6379(water/cement)`, with an R² of 0.2507. This supports our expectation that higher water-to-cement ratios generally correspond to lower compressive strength. The fitted model predicts a decrease of about 2.66 MPa for each 0.10 increase in the ratio. However, curing age, supplementary cementitious materials, and other mixture ingredients also need to be considered to explain the remaining variation.
+
+### Question 3: How does the presence of fly ash relate to concrete compressive strength at 28 days?
+
+A statistically significant difference was found between the two groups. Concrete containing fly ash (n = 217) had an average compressive strength of 34.07 MPa, while concrete without fly ash (n = 208) averaged 39.54 MPa. The difference was -5.47 MPa, with a Welch two-sample t-test p-value of 0.0001232, below the 0.05 significance level. The results show that the fly-ash group had lower average strength at 28 days. This answers our comparison question, but it does not establish that fly ash itself caused the difference because other ingredients and mix proportions were not controlled. Comparing otherwise similar mixtures at multiple curing ages would help determine how fly ash affects early and long-term strength.
+
+### Overall Conclusion
+
+All three questions produced identifiable trends or differences. The results show that curing age and water-to-cement ratio are associated with concrete compressive strength, and the presence of fly ash is associated with a difference in average 28-day strength. No individual variable fully explains the variability in strength. A multivariable analysis would be a useful next step to account for the combined influence of the ingredients and curing age.
+
+## Individual Reflections (Sub-Task 8)
+
+### Dylan Wagner
+
+I enjoyed working through this project because it allowed me to apply computational methods to an actual engineering problem. I was surprised by how much variation remained in the data even when the relationships followed our expectations. I learned how to use Python to organize data, perform statistical analysis, create plots, and interpret regression models. I also learned that finding a correlation does not necessarily mean that one variable causes another. If I were to do the project again, I would explore how multiple variables influence concrete strength together instead of primarily analyzing them individually.
+
+Throughout the semester, I have become more comfortable using Python and breaking larger problems into smaller, manageable tasks. I feel more confident in my ability to analyze engineering data and explain the results. This project also encouraged me to organize my code and work more systematically. I liked that the assignment allowed us to choose a dataset relevant to our interests. One improvement would be to provide an example of a completed GitHub project early in the semester so students have a clearer understanding of how to organize their code, results, and documentation.
+
+### Mitchell Kim
+
+*Draft for Mitchell to review and personalize before submission.*
+
+I thought this project was a useful way to apply what we learned in class to a real engineering dataset. What surprised me most was how much the concrete strength varied between samples that had the same curing age. Before analyzing the data, I expected curing time and the amount of water in the mixture to produce more consistent relationships. The project helped me understand how statistical methods and graphs can reveal trends that are difficult to see by looking at raw data. If I were to do the project again, I would compare mixtures with similar ingredient proportions and investigate the relationship between multiple variables rather than looking at each one separately.
+
+Over the semester, I have become more comfortable reading Python code, interpreting numerical results, and approaching engineering problems in smaller steps. I feel more confident about using computational tools to solve problems rather than relying entirely on manual calculations. Working on a team project also reinforced the importance of communicating progress and keeping files organized. I thought the hands-on labs and assignments provided a useful foundation for the project. One suggestion for improvement would be to include more examples of selecting appropriate statistical methods for different types of engineering data and explaining what the results mean.
+
+## Presentation and Live Demonstration (Sub-Task 9)
+
+The presentation covers the project title and team, motivation, dataset, research questions, analytical methods, Python implementation, results, and conclusions. The live demonstration introduces the repository and executes the analysis scripts for each of the three questions.
+
+The presentation is designed for 5–6 minutes, followed by a 5–6 minute live demonstration. From the project directory, execute:
+
+```bash
+python -m pip install -r requirements.txt
+python prepare_data.py
+python run_all.py
+```
+
+The individual analyses can also be executed separately:
+
+```bash
+python q1_curing_age.py
+python q2_water_cement.py
+python q3_fly_ash.py
+```
+
+The scripts produce numerical results and plots used to support the conclusions.
+
+## Report and Source Code (Sub-Task 10)
+
+The project report, Python source code, plots, and saved numerical results are organized in this repository. The [detailed numerical results](Phase_II_Results.md) provide additional statistical information for all three questions.
+
+Before submitting the repository URL in Canvas, confirm that the proposal and presentation files are included in the repository and that both team members have reviewed their individual reflections. Submit the presentation PDF and demonstration MP4 separately to the designated Canvas assignment.
 
 ## References
 
