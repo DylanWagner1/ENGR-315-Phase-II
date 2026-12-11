@@ -172,8 +172,6 @@ Throughout the semester, I have become more comfortable using Python and breakin
 
 ### Mitchell Kim
 
-*Draft for Mitchell to review and personalize before submission.*
-
 I thought this project was a useful way to apply what we learned in class to a real engineering dataset. What surprised me most was how much the concrete strength varied between samples that had the same curing age. Before analyzing the data, I expected curing time and the amount of water in the mixture to produce more consistent relationships. The project helped me understand how statistical methods and graphs can reveal trends that are difficult to see by looking at raw data. If I were to do the project again, I would compare mixtures with similar ingredient proportions and investigate the relationship between multiple variables rather than looking at each one separately.
 
 Over the semester, I have become more comfortable reading Python code, interpreting numerical results, and approaching engineering problems in smaller steps. I feel more confident about using computational tools to solve problems rather than relying entirely on manual calculations. Working on a team project also reinforced the importance of communicating progress and keeping files organized. I thought the hands-on labs and assignments provided a useful foundation for the project. One suggestion for improvement would be to include more examples of selecting appropriate statistical methods for different types of engineering data and explaining what the results mean.
