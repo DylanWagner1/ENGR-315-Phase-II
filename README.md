@@ -6,7 +6,7 @@
 
 [Project source code and files](ENGR315_Team33_PhaseII/) · [Detailed analysis results](ENGR315_Team33_PhaseII/Phase_II_Results.md)
 
-[Project proposal](Proposal.md)
+[Project proposal](Proposal.md) · [Final presentation (PDF)](Presentation.pdf)
 
 ## Objective and Motivation
 
@@ -204,7 +204,7 @@ The scripts produce numerical results and plots used to support the conclusions.
 
 The project report, Python source code, plots, and saved numerical results are organized in this repository. The [detailed numerical results](ENGR315_Team33_PhaseII/Phase_II_Results.md) provide additional statistical information for all three questions.
 
-The project proposal is included in this repository. Both team members have reviewed their individual reflections. The original proposal lists Team 31; the later repository report uses Team 33. Confirm the official team number before submission. Submit the presentation PDF and demonstration MP4 separately to the designated Canvas assignment.
+The project proposal and final presentation PDF are included in this repository. Both team members have reviewed their individual reflections. The original proposal lists Team 31; the later repository report uses Team 33. Confirm the official team number before submission. Submit the presentation PDF and demonstration MP4 separately to the designated Canvas assignment.
 
 ## References
 
